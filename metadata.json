@@ -1,0 +1,8 @@
+{
+  "name": "Zona Segura Copy",
+  "description": "Una plataforma empática y segura para el reporte de acoso, diseñada para brindar confianza y apoyo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
